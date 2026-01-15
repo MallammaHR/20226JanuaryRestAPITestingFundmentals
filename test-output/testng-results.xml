@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-14T23:34:42 CST" name="Default suite" finished-at="2026-01-14T23:34:48 CST" duration-ms="5655">
+    <groups>
+    </groups>
+    <test started-at="2026-01-14T23:34:42 CST" name="Default test" finished-at="2026-01-14T23:34:48 CST" duration-ms="5655">
+      <class name="RequestResponseSpecification.GetUserAndMultipleUserWithITest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:RequestResponseSpecification.GetUserAndMultipleUserWithITest@79924b]" started-at="2026-01-14T23:34:42 CST" name="setUp" finished-at="2026-01-14T23:34:44 CST" duration-ms="1043" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="getSingleUserTestWithId()[pri:0, instance:RequestResponseSpecification.GetUserAndMultipleUserWithITest@79924b]" started-at="2026-01-14T23:34:44 CST" name="getSingleUserTestWithId" finished-at="2026-01-14T23:34:47 CST" duration-ms="3204" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getSingleUserTestWithId -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:RequestResponseSpecification.GetUserAndMultipleUserWithITest@79924b]" started-at="2026-01-14T23:34:47 CST" name="setUp" finished-at="2026-01-14T23:34:47 CST" duration-ms="8" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="getUsersTest()[pri:0, instance:RequestResponseSpecification.GetUserAndMultipleUserWithITest@79924b]" started-at="2026-01-14T23:34:47 CST" name="getUsersTest" finished-at="2026-01-14T23:34:48 CST" duration-ms="1321" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getUsersTest -->
+      </class> <!-- RequestResponseSpecification.GetUserAndMultipleUserWithITest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
